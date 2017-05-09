@@ -28,3 +28,18 @@ There are 41 commits in application period. The main changes include:
 - Add Processing app with Processing.R into v1.0.1 [\#23](https://github.com/gaocegege/Processing.R/issues/23)
 - Add CHANGELOG, AUTHORS and CONTRIBUTING to be contributor-friendly
 - Fix some typos
+
+## Community Bonding Period
+
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/f7a05834c87bba0ccbbfd5a64d32472a73654d6a...4f31ca2)
+
+Until now.
+
+- Static Mode in Editor [\#7](https://github.com/gaocegege/Processing.R/issues/7)
+- builtin: Add curves function [\#31](https://github.com/gaocegege/Processing.R/pull/31)
+- Fix coding style according to codacy [\#29](https://github.com/gaocegege/Processing.R/pull/29)
+- Add 2D built-in functions  [\#27](https://github.com/gaocegege/Processing.R/pull/27)
+- travis: Simplify CI process [\#26](https://github.com/gaocegege/Processing.R/pull/26)
+- Support built-in color functions [\#32](https://github.com/gaocegege/Processing.R/pull/32)
+- Fix ant report [\#38](https://github.com/gaocegege/Processing.R/pull/38)
+- Setup coverage report [\#36](https://github.com/gaocegege/Processing.R/pull/36)
