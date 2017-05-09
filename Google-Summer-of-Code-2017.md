@@ -1,3 +1,5 @@
+The page describes the process of this project during Google Summer of Code 2017.
+
 ## Before Application
 
 [Full Changelog](https://github.com/gaocegege/Processing.R/compare/389377896c9e00560f0939511ad03ae66512f8c8...4cfaac550cbd9c647a656ad157559a6f39c4934c)
