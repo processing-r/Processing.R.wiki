@@ -1,5 +1,16 @@
 ## Before Application
 
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/389377896c9e00560f0939511ad03ae66512f8c8...4cfaac550cbd9c647a656ad157559a6f39c4934c)
+
+There are 23 commits before the application. The main changes include:
+
+- Mode: Active, Mix and Static [\#5](https://github.com/gaocegege/Processing.R/issues/5)
+- settings function [\#4](https://github.com/gaocegege/Processing.R/issues/4)
+- setup function [\#3](https://github.com/gaocegege/Processing.R/issues/3)
+- draw function [\#2](https://github.com/gaocegege/Processing.R/issues/2)
+- Demo [\#1](https://github.com/gaocegege/Processing.R/issues/1)
+
+
 ## Application Period
 
 [Full Changelog](https://github.com/gaocegege/Processing.R/compare/f7a05834c87bba0ccbbfd5a64d32472a73654d6a...4f31ca2)
