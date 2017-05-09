@@ -1,1 +1,1 @@
-TODO
+The progress of GSoC 2017 will be recorded here.
