@@ -33,7 +33,7 @@ There are 41 commits in application period. The main changes include:
 
 [Full Changelog](https://github.com/gaocegege/Processing.R/compare/309af252a0b513c853d28d2783d601d40f20c503...HEAD)
 
-Until now.
+There are 41 commits in application period. The main changes include:
 
 - Static Mode in Editor [\#7](https://github.com/gaocegege/Processing.R/issues/7)
 - builtin: Add curves function [\#31](https://github.com/gaocegege/Processing.R/pull/31)
@@ -43,3 +43,17 @@ Until now.
 - Support built-in color functions [\#32](https://github.com/gaocegege/Processing.R/pull/32)
 - Fix ant report [\#38](https://github.com/gaocegege/Processing.R/pull/38)
 - Setup coverage report [\#36](https://github.com/gaocegege/Processing.R/pull/36)
+- adopt style guide for R code and examples [\#52](https://github.com/gaocegege/Processing.R/issues/52)
+- Install R examples while installing Processing.R mode [\#48](https://github.com/gaocegege/Processing.R/issues/48)
+- Code review for Processing.R [\#54](https://github.com/gaocegege/Processing.R/issues/54)
+- macOS fails to run Processing.R [\#47](https://github.com/gaocegege/Processing.R/issues/47)
+- PDE mode installation \(manual\) [\#42](https://github.com/gaocegege/Processing.R/issues/42)
+- Add an object oriented example [\#41](https://github.com/gaocegege/Processing.R/issues/41)
+- Travis fails according to ant report [\#37](https://github.com/gaocegege/Processing.R/issues/37)
+- Comments highlight error in Processing IDE [\#35](https://github.com/gaocegege/Processing.R/issues/35)
+- Fail to build mode in macOS [\#33](https://github.com/gaocegege/Processing.R/issues/33)
+- Add Processing app with Processing.R into v1.0.1 [\#23](https://github.com/gaocegege/Processing.R/issues/23)
+- Add logger support to Processing.R [\#22](https://github.com/gaocegege/Processing.R/issues/22)
+- Re-direct STDOUT to console in Processing.app [\#20](https://github.com/gaocegege/Processing.R/issues/20)
+- RLangPApplet singleton [\#6](https://github.com/gaocegege/Processing.R/issues/6)
+- examples: Add a 3d example [\#46](https://github.com/gaocegege/Processing.R/pull/46)
