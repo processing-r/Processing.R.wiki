@@ -33,7 +33,7 @@ There are 41 commits in application period. The main changes include:
 
 [Full Changelog](https://github.com/gaocegege/Processing.R/compare/309af252a0b513c853d28d2783d601d40f20c503...HEAD)
 
-There are 41 commits in application period. The main changes include:
+There are 41 commits in community bonding period. The main changes include:
 
 - Static Mode in Editor [\#7](https://github.com/gaocegege/Processing.R/issues/7)
 - builtin: Add curves function [\#31](https://github.com/gaocegege/Processing.R/pull/31)
