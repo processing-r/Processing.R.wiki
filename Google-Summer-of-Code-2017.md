@@ -31,7 +31,7 @@ There are 41 commits in application period. The main changes include:
 
 ## Community Bonding Period
 
-[Full Changelog](https://github.com/gaocegege/Processing.R/compare/309af252a0b513c853d28d2783d601d40f20c503...HEAD)
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/309af252a0b513c853d28d2783d601d40f20c503...e587d5d125f1137b5ae77917e58a68f8fee9fac6)
 
 There are 41 commits in community bonding period. The main changes include:
 
