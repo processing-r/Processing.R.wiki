@@ -57,3 +57,24 @@ There are 41 commits in community bonding period. The main changes include:
 - Re-direct STDOUT to console in Processing.app [\#20](https://github.com/gaocegege/Processing.R/issues/20)
 - RLangPApplet singleton [\#6](https://github.com/gaocegege/Processing.R/issues/6)
 - examples: Add a 3d example [\#46](https://github.com/gaocegege/Processing.R/pull/46)
+
+# Evaluation 1
+
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.2...HEAD)
+
+**Closed issues:**
+
+- New release \(pre-GSOC\) [\#70](https://github.com/gaocegege/Processing.R/issues/70)
+- coala: Support code linting for Java [\#69](https://github.com/gaocegege/Processing.R/issues/69)
+- Adapt float type in language level by renjin [\#61](https://github.com/gaocegege/Processing.R/issues/61)
+- adopt style guide for R code and examples [\#52](https://github.com/gaocegege/Processing.R/issues/52)
+- Package necessary deps when installation [\#43](https://github.com/gaocegege/Processing.R/issues/43)
+- Support more built-in functions  [\#16](https://github.com/gaocegege/Processing.R/issues/16)
+
+**Merged pull requests:**
+
+- Support float from renjin [\#79](https://github.com/gaocegege/Processing.R/pull/79) ([gaocegege](https://github.com/gaocegege))
+- ant: Remove test dependencies from build process [\#76](https://github.com/gaocegege/Processing.R/pull/76) ([gaocegege](https://github.com/gaocegege))
+- LICENSE: GPLv3 [\#74](https://github.com/gaocegege/Processing.R/pull/74) ([gaocegege](https://github.com/gaocegege))
+- Fix the code style according to coala [\#73](https://github.com/gaocegege/Processing.R/pull/73) ([gaocegege](https://github.com/gaocegege))
+- style: Update code with google style [\#72](https://github.com/gaocegege/Processing.R/pull/72) ([gaocegege](https://github.com/gaocegege))
