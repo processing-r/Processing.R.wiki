@@ -1,5 +1,7 @@
 This tool generates docs from `examples/reference`.
 
+## Reference structure
+
 The structure of `examples/reference` should be:
 
 ```
@@ -12,6 +14,8 @@ examples/
       <function-name>2/
       ...
 ```
+
+## YML file structure
 
 The structure of .property.yml, see [examples/reference/arc/.property.yml](https://github.com/gaocegege/Processing.R/blob/e42be9fe600791a86faa3eb0f977b6ae317f40a7/examples/reference/arc/.property.yml) as a example: 
 
@@ -28,3 +32,63 @@ related:
   - <name of related function>
   - ...
 ```
+
+## Categories and subcategories
+
+These are taken from the [Processing Reference](https://processing.org/reference/). They are:
+
+-  Structure
+-  Environment
+-  Data
+	-  Primitive
+	-  Composite
+	-  Conversion
+	-  String Functions
+	-  Array Functions
+-  Control
+	-  Relational Operators
+	-  Iteration
+	-  Conditionals
+	-  Logical Operators
+-  Shape
+	-  2D Primitives
+	-  Curves
+	-  3D Primitives
+	-  Attributes
+	-  Vertex
+	-  Loading & Displaying
+	-  Input
+	-  Mouse
+	-  Keyboard
+	-  Files
+	-  Time & Date
+-  Output
+	-  Text Area
+	-  Image
+	-  Files
+-  Transform
+-  Lights, Camera
+	-  Lights
+	-  Camera
+	-  Coordinates
+	-  Material Properties
+-  Color
+	-  Setting
+	-  Creating & Reading
+-  Image
+	-  Loading & Displaying
+	-  Textures
+	-  Pixels
+	-  Rendering
+	-  Shaders
+-  Typography
+	-  Loading & Displaying
+	-  Attributes
+	-  Metrics
+-  Math
+	-  Operators
+	-  Bitwise Operators
+	-  Calculation
+	-  Trigonometry
+	-  Random
+-  Constants
