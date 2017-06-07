@@ -1,5 +1,3 @@
-# Docs generator tool
-
 This tool generates docs from `examples/reference`.
 
 The structure of `examples/reference` should be:
