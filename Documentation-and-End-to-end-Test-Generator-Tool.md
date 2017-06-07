@@ -1,4 +1,4 @@
-This tool generates docs from `examples/reference`.
+This tool generates docs and e2e test cases from `examples/reference`.
 
 ## Reference structure
 
@@ -10,12 +10,15 @@ examples/
     <function-name>/
       .property.yml
       <function-name>1/
+        .test.yml
         <function-name>1.rpde
       <function-name>2/
       ...
 ```
 
 ## YML file structure
+
+### .property.yml
 
 The structure of .property.yml, see [examples/reference/arc/.property.yml](https://github.com/gaocegege/Processing.R/blob/e42be9fe600791a86faa3eb0f977b6ae317f40a7/examples/reference/arc/.property.yml) as a example: 
 
@@ -31,6 +34,13 @@ parametes:
 related:
   - <name of related function>
   - ...
+```
+
+## .test.yml
+
+```yml
+test:
+  reference: <URL to the png of the example>
 ```
 
 ## Categories and subcategories
