@@ -64,6 +64,11 @@ There are 41 commits in community bonding period. The main changes include:
 
 **Closed issues:**
 
+- Error when run example/reference [\#106](https://github.com/gaocegege/Processing.R/issues/106)
+- Travis-CI testing and Docker error? [\#101](https://github.com/gaocegege/Processing.R/issues/101)
+- trigonometry is not in example in PDE [\#96](https://github.com/gaocegege/Processing.R/issues/96)
+- Support description and syntax in reference by .property.yml [\#93](https://github.com/gaocegege/Processing.R/issues/93)
+- Runner.jar blocks although exit is called [\#89](https://github.com/gaocegege/Processing.R/issues/89)
 - New release \(pre-GSOC\) [\#70](https://github.com/gaocegege/Processing.R/issues/70)
 - coala: Support code linting for Java [\#69](https://github.com/gaocegege/Processing.R/issues/69)
 - Adapt float type in language level by renjin [\#61](https://github.com/gaocegege/Processing.R/issues/61)
@@ -73,6 +78,16 @@ There are 41 commits in community bonding period. The main changes include:
 
 **Merged pull requests:**
 
+- reference: Migrate property from processing.py [\#105](https://github.com/gaocegege/Processing.R/pull/105) ([gaocegege](https://github.com/gaocegege))
+- test: Generate test cases from reference code [\#102](https://github.com/gaocegege/Processing.R/pull/102) ([gaocegege](https://github.com/gaocegege))
+- Rename to add the example into mode distribution [\#100](https://github.com/gaocegege/Processing.R/pull/100) ([gaocegege](https://github.com/gaocegege))
+- Pre-processor: Remove processing prefix [\#95](https://github.com/gaocegege/Processing.R/pull/95) ([gaocegege](https://github.com/gaocegege))
+- reference: Add description and parameters [\#94](https://github.com/gaocegege/Processing.R/pull/94) ([gaocegege](https://github.com/gaocegege))
+- reference: Add category properties [\#92](https://github.com/gaocegege/Processing.R/pull/92) ([gaocegege](https://github.com/gaocegege))
+- reference: Fix the integer transfer [\#91](https://github.com/gaocegege/Processing.R/pull/91) ([gaocegege](https://github.com/gaocegege))
+- Runner: Exit when finished [\#90](https://github.com/gaocegege/Processing.R/pull/90) ([gaocegege](https://github.com/gaocegege))
+- examples: add R sketches equivalent to examples in Processing\(Java\) reference [\#88](https://github.com/gaocegege/Processing.R/pull/88) ([gaocegege](https://github.com/gaocegege))
+- Establish e2e test architecture [\#87](https://github.com/gaocegege/Processing.R/pull/87) ([gaocegege](https://github.com/gaocegege))
 - Support float from renjin [\#79](https://github.com/gaocegege/Processing.R/pull/79) ([gaocegege](https://github.com/gaocegege))
 - ant: Remove test dependencies from build process [\#76](https://github.com/gaocegege/Processing.R/pull/76) ([gaocegege](https://github.com/gaocegege))
 - LICENSE: GPLv3 [\#74](https://github.com/gaocegege/Processing.R/pull/74) ([gaocegege](https://github.com/gaocegege))
