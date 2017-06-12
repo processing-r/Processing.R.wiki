@@ -80,7 +80,10 @@ There are 41 commits in community bonding period. The main changes include:
 
 **Merged pull requests:**
 
+- README: Add reference [\#113](https://github.com/gaocegege/Processing.R/pull/113) ([gaocegege](https://github.com/gaocegege))
+- Finish shape reference [\#109](https://github.com/gaocegege/Processing.R/pull/109) ([gaocegege](https://github.com/gaocegege))
 - reference: Migrate property from processing.py [\#105](https://github.com/gaocegege/Processing.R/pull/105) ([gaocegege](https://github.com/gaocegege))
+- Add reference sketches [\#104](https://github.com/gaocegege/Processing.R/pull/104) ([gaocegege](https://github.com/gaocegege))
 - test: Generate test cases from reference code [\#102](https://github.com/gaocegege/Processing.R/pull/102) ([gaocegege](https://github.com/gaocegege))
 - Rename to add the example into mode distribution [\#100](https://github.com/gaocegege/Processing.R/pull/100) ([gaocegege](https://github.com/gaocegege))
 - Pre-processor: Remove processing prefix [\#95](https://github.com/gaocegege/Processing.R/pull/95) ([gaocegege](https://github.com/gaocegege))
