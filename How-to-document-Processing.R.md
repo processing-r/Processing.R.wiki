@@ -4,13 +4,14 @@ Please help migrate documentation from Processing to Processing.R by following t
 
 The process is:
 
-1. Choose an undocumented reference folder containing no example subfolders, e.g. `/examples/reference/ambient/`
-1. Look up the Processing(Java) reference page, e.g. `https://processing.org/reference/ambient_.html`
-1. In the reference folder, update `.property.yml` from Processing.py to Processing.R details (if needed)
-1. For each example appearing in the Processing(Java) reference:
-    1. add an example subfolder, e.g. `/examples/reference/ambient/ambient0/`
-    1. add a name-matching .rpde file, e.g. `/examples/reference/ambient/ambient0/ambient0.rpde`
-    1. if the Processing(Java) reference example has an image, create a `.test.yml` pointing to that image
+1. **Choose** an undocumented reference folder containing no example subfolders, e.g. `/examples/reference/ambient/`
+1. **Look up** the Processing(Java) reference page, e.g. `https://processing.org/reference/ambient_.html`
+1. **Document** the reference by updating `.property.yml` -- existing content may be imported from Processing.py and need updating to Processing.R details
+1. **Add Example(s)** for each example appearing in the Processing(Java) reference:
+    1. add an example subfolder and name-matching .rpde file, e.g. `/examples/reference/ambient/ambient0/ambient0.rpde`
+    1. **translate** the Processing(Java) example into the Processing.R equivalent in the .rpde file
+    1. if the Processing(Java) reference example has an image:
+        1. **add a test** configuration by creating a `.test.yml` file pointing to that image
 
 ## Details
 
