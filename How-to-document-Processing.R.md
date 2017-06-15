@@ -14,8 +14,6 @@ The process is:
 
 ## Details
 
-ambient0.rpde
-
 First choose a function or keyword that is not documented in Processing.R. This will be a folder in [/master/examples/reference](https://github.com/gaocegege/Processing.R/tree/master/examples/reference) that contains only a .yml file, or nothing (no example folders. It corresponds to a reference keyword on the [Processing Reference](https://processing.org/reference/) page. We will be translating the example code sketches from that reference into R and added tests to confirm that the R documentation will generate the same visual output as the official reference.
 
 
