@@ -22,7 +22,22 @@ As an example:
 
 1. Choose a function or keyword. We choose: [`ambient`](https://processing.org/reference/ambient_.html). 
 2. Add a new folder in the corresponding folder: Create [ambient0](https://github.com/gaocegege/Processing.R/tree/master/examples/reference/ambient/ambient0) in examples/reference/ambient, which means that this is the first example for ambient.
-3. Create two files in the folder, one is `.test.yml`, and the other is `ambient0.rpde`. In `ambient0.rpde` you should put the example code, and in `.test.yml` you need to put the link to example's image in Processing.org. In this case, the code in ambient0 should be:
+3. Create two files in the folder, one is `.test.yml`, and the other is `ambient0.rpde`. In `ambient0.rpde` you should put the example code, and in `.test.yml` you need to put the link to example's image in Processing.org.
+
+In this case, the original Processing(Java) code from the [ambient reference](https://processing.org/reference/ambient_.html) is:
+
+```
+size(100, 100, P3D);
+background(0);
+noStroke();
+directionalLight(153, 153, 153, .5, 0, -1);
+ambientLight(153, 102, 0);
+ambient(51, 26, 0);
+translate(70, 50, 0);
+sphere(30);
+```
+
+...so the new Processing.R code in `ambient0.rpde` should be:
 
 ```R
 P3D <- "processing.opengl.PGraphics3D"
@@ -34,17 +49,19 @@ settings <- function() {
 draw <- function() {
     background(0)
     noStroke()
-    background(0)
-    directionalLight(204, 204, 204, 0.5, 0, -1)
-    emissive(0, 26, 51)
+    directionalLight(153, 153, 153, 0.5, 0, -1)
+    ambientLight(153, 102, 0)
+    ambient(51, 26, 0)
     translate(70, 50, 0)
     sphere(30)
 }
 ```
 
-You can see it is a little different with the example code in [Processing Reference](https://processing.org/reference/ambient_.html), since this is written in R.
+You can see it is a little different since this is written in R. Most of the differences are minor, such as no semicolons.
 
-and the code in `.test.yml` should be:
+One big difference is that many Processing(Java) sketches are not defined instide `settings()` `setup()` or `draw()` functions -- they are instead written as a simple series of statements in "immediate mode." Processing.R however currently needs to use `settings()` and `draw()` in order to call `size()` or set up the 3D mode correctly.
+
+The code in `.test.yml` should be:
 
 ```yml
 test:
