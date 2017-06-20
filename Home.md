@@ -14,6 +14,7 @@ To review the project thus far:
    -  [feasability-research](https://github.com/gaocegege/Processing.R/issues?q=is%3Aissue+is%3Aopen+label%3Atype%2Ffeasibility-research)
    -  [to-be-claimed](https://github.com/gaocegege/Processing.R/issues?q=is%3Aissue+is%3Aopen+label%3Astatus%2Fto-be-claimed)
    -  [for-new-contributors](https://github.com/gaocegege/Processing.R/issues?q=is%3Aissue+is%3Aopen+label%3Afor-new-contributors)
+-  Examples are generated in this repo, the docs website is hosted out of a separate repo, [Processing.R-docs](https://github.com/Processing-R/Processing.R-docs) 
 
 See also:
 
