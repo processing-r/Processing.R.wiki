@@ -112,3 +112,32 @@ There are 41 commits in community bonding period. The main changes include:
 - LICENSE: GPLv3 [\#74](https://github.com/gaocegege/Processing.R/pull/74) ([gaocegege](https://github.com/gaocegege))
 - Fix the code style according to coala [\#73](https://github.com/gaocegege/Processing.R/pull/73) ([gaocegege](https://github.com/gaocegege))
 - style: Update code with google style [\#72](https://github.com/gaocegege/Processing.R/pull/72) ([gaocegege](https://github.com/gaocegege))
+
+
+## Evaluation 2
+
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.3...HEAD)
+
+**Closed issues:**
+
+- R package example code [\#151](https://github.com/gaocegege/Processing.R/issues/151)
+- Library example code and test case [\#149](https://github.com/gaocegege/Processing.R/issues/149)
+- Support render keywords in size\(\) [\#50](https://github.com/gaocegege/Processing.R/issues/50)
+- LibraryImporter: Fix ad-hoc code [\#136](https://github.com/gaocegege/Processing.R/issues/136)
+- Support packages \(libraries\) in R [\#17](https://github.com/gaocegege/Processing.R/issues/17)
+- Add pre-processer into Processing.R [\#9](https://github.com/gaocegege/Processing.R/issues/9)
+
+**Merged pull requests:**
+
+- RLangMode: Add examples of R packages [\#152](https://github.com/gaocegege/Processing.R/pull/152) ([gaocegege](https://github.com/gaocegege))
+- Add reference and library example [\#150](https://github.com/gaocegege/Processing.R/pull/150) ([gaocegege](https://github.com/gaocegege))
+- feat: add keyboard event [\#148](https://github.com/gaocegege/Processing.R/pull/148) ([hawkingrei](https://github.com/hawkingrei))
+- Add built-in constants [\#146](https://github.com/gaocegege/Processing.R/pull/146) ([gaocegege](https://github.com/gaocegege))
+- badge: Deprecate docker [\#145](https://github.com/gaocegege/Processing.R/pull/145) ([gaocegege](https://github.com/gaocegege))
+- badge: Remove codacy coverage badge [\#144](https://github.com/gaocegege/Processing.R/pull/144) ([gaocegege](https://github.com/gaocegege))
+- Pop error or exception to PDE [\#85](https://github.com/gaocegege/Processing.R/pull/85) ([gaocegege](https://github.com/gaocegege))
+- ci: Remove renjin specific config [\#138](https://github.com/gaocegege/Processing.R/pull/138) ([gaocegege](https://github.com/gaocegege))
+- LibraryImporter: Fix ad-hoc code [\#137](https://github.com/gaocegege/Processing.R/pull/137) ([gaocegege](https://github.com/gaocegege))
+- core.R: Support static functions in PApplet [\#134](https://github.com/gaocegege/Processing.R/pull/134) ([gaocegege](https://github.com/gaocegege))
+- Support Processing libraries [\#133](https://github.com/gaocegege/Processing.R/pull/133) ([gaocegege](https://github.com/gaocegege))
+- Support Package in R [\#83](https://github.com/gaocegege/Processing.R/pull/83) ([gaocegege](https://github.com/gaocegege))
