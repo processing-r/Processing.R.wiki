@@ -165,7 +165,7 @@ There are 41 commits in community bonding period. The main changes include:
 
 ## Evaluation 3
 
-37 commits, 264 changed files with 2,195 additions and 906 deletions.
+36 commits, 325 changed files with 3,147 additions and 898 deletions.
 
 [Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.4...v1.0.5)
 
