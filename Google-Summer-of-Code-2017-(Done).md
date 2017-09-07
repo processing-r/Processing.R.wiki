@@ -118,7 +118,7 @@ There are 41 commits in community bonding period. The main changes include:
 
 37 commits, 264 changed files with 2,195 additions and 906 deletions.
 
-[Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.3...HEAD)
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.3...v1.0.4)
 
 **Closed issues:**
 
@@ -162,3 +162,55 @@ There are 41 commits in community bonding period. The main changes include:
 - core.R: Support static functions in PApplet [\#134](https://github.com/gaocegege/Processing.R/pull/134) ([gaocegege](https://github.com/gaocegege))
 - Support Processing libraries [\#133](https://github.com/gaocegege/Processing.R/pull/133) ([gaocegege](https://github.com/gaocegege))
 - Support Package in R [\#83](https://github.com/gaocegege/Processing.R/pull/83) ([gaocegege](https://github.com/gaocegege))
+
+## Evaluation 3
+
+37 commits, 264 changed files with 2,195 additions and 906 deletions.
+
+[Full Changelog](https://github.com/gaocegege/Processing.R/compare/v1.0.4...v1.0.5)
+
+**Closed issues:**
+
+- frameRate variable named to match others [\#214](https://github.com/gaocegege/Processing.R/issues/214)
+- docs--broken reference link [\#213](https://github.com/gaocegege/Processing.R/issues/213)
+- Redirect all errors to PDE console [\#211](https://github.com/gaocegege/Processing.R/issues/211)
+- Credits in Processing.R reference docs [\#206](https://github.com/gaocegege/Processing.R/issues/206)
+- Conflict between mousePressed and mousPressed\(\) [\#194](https://github.com/gaocegege/Processing.R/issues/194)
+- Implement complete print logic [\#174](https://github.com/gaocegege/Processing.R/issues/174)
+- libraryImport video example: can't define movieEvent hook [\#166](https://github.com/gaocegege/Processing.R/issues/166)
+- Support the event function [\#163](https://github.com/gaocegege/Processing.R/issues/163)
+- example: Add example for focus. [\#160](https://github.com/gaocegege/Processing.R/issues/160)
+- Support built-in variables [\#98](https://github.com/gaocegege/Processing.R/issues/98)
+- Support Reading and Creating built-in functions [\#86](https://github.com/gaocegege/Processing.R/issues/86)
+- Support Processing libraries [\#58](https://github.com/gaocegege/Processing.R/issues/58)
+
+**Merged pull requests:**
+
+- BuiltinApplet: Add pixelDensity [\#217](https://github.com/gaocegege/Processing.R/pull/217) ([gaocegege](https://github.com/gaocegege))
+- Update frameRate [\#216](https://github.com/gaocegege/Processing.R/pull/216) ([gaocegege](https://github.com/gaocegege))
+- SketchRunner: Redirect all errors to PDE console [\#212](https://github.com/gaocegege/Processing.R/pull/212) ([gaocegege](https://github.com/gaocegege))
+- src: Refactor the logic about key [\#210](https://github.com/gaocegege/Processing.R/pull/210) ([gaocegege](https://github.com/gaocegege))
+- Fix mousePressed and add examples [\#208](https://github.com/gaocegege/Processing.R/pull/208) ([gaocegege](https://github.com/gaocegege))
+- lib: Update [\#207](https://github.com/gaocegege/Processing.R/pull/207) ([gaocegege](https://github.com/gaocegege))
+- reference: Add the missing images [\#205](https://github.com/gaocegege/Processing.R/pull/205) ([gaocegege](https://github.com/gaocegege))
+- reference: Add missing test.yml [\#204](https://github.com/gaocegege/Processing.R/pull/204) ([gaocegege](https://github.com/gaocegege))
+- reference: Add Color [\#203](https://github.com/gaocegege/Processing.R/pull/203) ([gaocegege](https://github.com/gaocegege))
+- reference: Add time [\#202](https://github.com/gaocegege/Processing.R/pull/202) ([gaocegege](https://github.com/gaocegege))
+- reference: Update control [\#201](https://github.com/gaocegege/Processing.R/pull/201) ([gaocegege](https://github.com/gaocegege))
+- core.R: Add all constants in Processing [\#200](https://github.com/gaocegege/Processing.R/pull/200) ([gaocegege](https://github.com/gaocegege))
+- \*: Fix the name of the mode [\#198](https://github.com/gaocegege/Processing.R/pull/198) ([gaocegege](https://github.com/gaocegege))
+- \*: Update the version [\#197](https://github.com/gaocegege/Processing.R/pull/197) ([gaocegege](https://github.com/gaocegege))
+- \*: Add deploy script [\#196](https://github.com/gaocegege/Processing.R/pull/196) ([gaocegege](https://github.com/gaocegege))
+- reference: Refactor docs about structure [\#195](https://github.com/gaocegege/Processing.R/pull/195) ([gaocegege](https://github.com/gaocegege))
+- reference: Add all items in mouse [\#193](https://github.com/gaocegege/Processing.R/pull/193) ([gaocegege](https://github.com/gaocegege))
+- Example: Add data [\#192](https://github.com/gaocegege/Processing.R/pull/192) ([gaocegege](https://github.com/gaocegege))
+- core.R: Add colorMode specific constants [\#191](https://github.com/gaocegege/Processing.R/pull/191) ([gaocegege](https://github.com/gaocegege))
+- demo: Fix the demo [\#190](https://github.com/gaocegege/Processing.R/pull/190) ([gaocegege](https://github.com/gaocegege))
+- ignore: Ignore build.properties [\#189](https://github.com/gaocegege/Processing.R/pull/189) ([gaocegege](https://github.com/gaocegege))
+- \*: Add version in PDE [\#188](https://github.com/gaocegege/Processing.R/pull/188) ([gaocegege](https://github.com/gaocegege))
+- \*: Fix the callback function [\#187](https://github.com/gaocegege/Processing.R/pull/187) ([gaocegege](https://github.com/gaocegege))
+- Examples/importLibrary: sound and DXF [\#183](https://github.com/gaocegege/Processing.R/pull/183) ([jeremydouglass](https://github.com/jeremydouglass))
+- example: Add more cases [\#182](https://github.com/gaocegege/Processing.R/pull/182) ([gaocegege](https://github.com/gaocegege))
+- build.xml: Remove useless dep [\#180](https://github.com/gaocegege/Processing.R/pull/180) ([gaocegege](https://github.com/gaocegege))
+- \*: Support libraries in cli runner [\#179](https://github.com/gaocegege/Processing.R/pull/179) ([gaocegege](https://github.com/gaocegege))
+- Refactor the documentation about docker [\#177](https://github.com/gaocegege/Processing.R/pull/177) ([gaocegege](https://github.com/gaocegege))
